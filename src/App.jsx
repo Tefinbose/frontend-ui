@@ -1,9 +1,9 @@
 
 import { Route,Routes } from 'react-router-dom'
 import './App.css'
-import LoginPage from './components/LoginPage'
-import RegisterPage from './components/RegisterPage'
-import ForgetPass from './components/ForgetPass'
+import LoginPage from './Components/LoginPage'
+import RegisterPage from './Components/RegisterPage'
+import ForgetPass from './Components/ForgetPass'
 
 import './App.css'
 
